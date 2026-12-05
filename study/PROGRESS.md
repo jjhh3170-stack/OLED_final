@@ -29,4 +29,5 @@
 - [x] Part 1 p5~7: potential curve, 진동 준위, S1/T1 교차(ISC), Jablonski와 스펙트럼, Beer-Lambert
 - [x] Part 1 p8~12: σ/π/n/π*/σ* 순서, 전이 종류와 λmax·ε, 금지 전이, n→π* 약한 이유, conjugation (bathochromic+hyperchromic)
 - [x] Part 1 p13~15: 흡수 onset으로 optical bandgap (NPB 397 nm → 3.12 eV), 용매 극성 효과 (n→π* blue, π→π* red)
-- [ ] 다음: Part 1 p16~21 (흡수와 발광, spin-orbit coupling, Franck-Condon)
+- [x] Part 1 p16~21: Jablonski 전체와 시간 척도, Kasha 규칙, IC/ISC, spin-orbit coupling과 heavy atom 효과, Franck-Condon 수직 전이와 진동 겹침, 거울상, 안트라센 S/T 흡수·발광
+- [ ] 다음: Part 1 p22~26 (exciton, singlet/triplet 25:75, ΔEST, 인광)
