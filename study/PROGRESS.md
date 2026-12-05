@@ -10,10 +10,21 @@
 3. 기출문제 족보 같이 풀기 (사용자가 제공 예정)
 
 ## 방식
-- 한 페이지씩: Kiro가 페이지 번호를 말하면 사용자가 그 페이지를 보고, Kiro가 그 페이지를 자세히 설명한다.
+- 주제별 묶음: Kiro가 페이지 범위를 말하면 사용자가 그 페이지들을 보고, Kiro가 묶어서 설명한다. 핵심 페이지는 자세히, 참고용 페이지는 짧게. 각 파트 끝의 'n주차 실험' 소개 페이지는 실험 공부 단계에서 다룬다.
+
+## Part 1 묶음
+1. p2~4 MO 이론, HOMO/LUMO, band gap (완료)
+2. p5~7 potential curve, Jablonski, Beer-Lambert
+3. p8~12 전이 종류 (σ→σ*, π→π*, n→π*), conjugation
+4. p13~15 band gap 측정, 용매 효과
+5. p16~21 흡수와 발광, spin-orbit coupling, Franck-Condon
+6. p22~26 exciton, singlet/triplet, ΔEST, 인광
+7. p27~37 분자 시뮬레이션 (DFT, Gaussian), 가볍게
+8. p38~40 1~3주차 실험 소개 → 실험 단계
 
 ## 진도
 - [x] Part 1 p2: 분자 궤도 이론, 결합/반결합 궤도, 결합 차수
 - [x] Part 1 p3: N₂·O₂ MO 도표, s-p 혼성에 의한 순서 바뀜, HOMO/LUMO, 결합 차수, 상자성
 - [x] Part 1 p4: 에틸렌 σ/π/π*/σ*, HOMO=π, LUMO=π*, transport vs optical bandgap
-- [ ] 다음: Part 1 p5 (Potential curve, 진동 준위)
+- [x] Part 1 p5~7: potential curve, 진동 준위, S1/T1 교차(ISC), Jablonski와 스펙트럼, Beer-Lambert
+- [ ] 다음: Part 1 p8~12 (전이 종류, conjugation)
