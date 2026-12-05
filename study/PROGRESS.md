@@ -9,6 +9,9 @@
 2. 실험 내용 (manuals/ 매뉴얼 + reports/ 보고서)
 3. 기출문제 족보 같이 풀기 (사용자가 제공 예정)
 
+## 방식
+- 한 페이지씩: Kiro가 페이지 번호를 말하면 사용자가 그 페이지를 보고, Kiro가 그 페이지를 자세히 설명한다.
+
 ## 진도
-- [x] Part 1 p2~7: MO 이론, 결합 차수, HOMO/LUMO, band gap, potential curve, Jablonski 개요, Beer-Lambert
-- [ ] 다음: Part 1 p8~15 (σ→σ*, π→π*, n→π*, conjugation, band gap 측정, 용매 효과)
+- [x] Part 1 p2: 분자 궤도 이론, 결합/반결합 궤도, 결합 차수
+- [ ] 다음: Part 1 p3 (N₂, O₂ MO 도표, HOMO/LUMO)
