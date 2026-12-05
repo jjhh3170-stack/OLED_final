@@ -14,4 +14,5 @@
 
 ## 진도
 - [x] Part 1 p2: 분자 궤도 이론, 결합/반결합 궤도, 결합 차수
-- [ ] 다음: Part 1 p3 (N₂, O₂ MO 도표, HOMO/LUMO)
+- [x] Part 1 p3: N₂·O₂ MO 도표, s-p 혼성에 의한 순서 바뀜, HOMO/LUMO, 결합 차수, 상자성
+- [ ] 다음: Part 1 p4 (Band gap, σ/π/π*/σ*)
