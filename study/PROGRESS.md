@@ -28,4 +28,5 @@
 - [x] Part 1 p4: 에틸렌 σ/π/π*/σ*, HOMO=π, LUMO=π*, transport vs optical bandgap
 - [x] Part 1 p5~7: potential curve, 진동 준위, S1/T1 교차(ISC), Jablonski와 스펙트럼, Beer-Lambert
 - [x] Part 1 p8~12: σ/π/n/π*/σ* 순서, 전이 종류와 λmax·ε, 금지 전이, n→π* 약한 이유, conjugation (bathochromic+hyperchromic)
-- [ ] 다음: Part 1 p13~15 (흡수로 band gap 측정, 용매 효과)
+- [x] Part 1 p13~15: 흡수 onset으로 optical bandgap (NPB 397 nm → 3.12 eV), 용매 극성 효과 (n→π* blue, π→π* red)
+- [ ] 다음: Part 1 p16~21 (흡수와 발광, spin-orbit coupling, Franck-Condon)
