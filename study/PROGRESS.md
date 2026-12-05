@@ -27,4 +27,5 @@
 - [x] Part 1 p3: N₂·O₂ MO 도표, s-p 혼성에 의한 순서 바뀜, HOMO/LUMO, 결합 차수, 상자성
 - [x] Part 1 p4: 에틸렌 σ/π/π*/σ*, HOMO=π, LUMO=π*, transport vs optical bandgap
 - [x] Part 1 p5~7: potential curve, 진동 준위, S1/T1 교차(ISC), Jablonski와 스펙트럼, Beer-Lambert
-- [ ] 다음: Part 1 p8~12 (전이 종류, conjugation)
+- [x] Part 1 p8~12: σ/π/n/π*/σ* 순서, 전이 종류와 λmax·ε, 금지 전이, n→π* 약한 이유, conjugation (bathochromic+hyperchromic)
+- [ ] 다음: Part 1 p13~15 (흡수로 band gap 측정, 용매 효과)
