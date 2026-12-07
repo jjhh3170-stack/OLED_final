@@ -31,4 +31,5 @@
 - [x] Part 1 p13~15: 흡수 onset으로 optical bandgap (NPB 397 nm → 3.12 eV), 용매 극성 효과 (n→π* blue, π→π* red)
 - [x] Part 1 p16~21: Jablonski 전체와 시간 척도, Kasha 규칙, IC/ISC, spin-orbit coupling과 heavy atom 효과, Franck-Condon 수직 전이와 진동 겹침, 거울상, 안트라센 S/T 흡수·발광
 - [x] Part 1 p22~26: EL exciton 형성, singlet 1개/triplet 3개 스핀 상태, 25:75, 형광/인광 IQE 한계, ΔEST 원인(교환 상호작용)과 크기 결정 요인, 인광 수명과 heavy atom 효과(할로젠 치환)
-- [ ] 다음: Part 1 p27~37 (분자 시뮬레이션 DFT, Gaussian), 가볍게
+- [x] Part 1 p27~37: CAMD 방법 3종, HF/LCAO-MO, Born-Oppenheimer, DFT(전자 밀도, Hohenberg-Kohn, Kohn-Sham), basis set 5종, B3LYP/6-31G(d), 구조 최적화
+- [ ] 다음: Part 2 p2~10 (스핀코팅) — Part 1 p38~40 실험 소개는 실험 단계에서
