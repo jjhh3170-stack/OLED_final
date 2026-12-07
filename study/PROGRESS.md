@@ -33,4 +33,5 @@
 - [x] Part 1 p22~26: EL exciton 형성, singlet 1개/triplet 3개 스핀 상태, 25:75, 형광/인광 IQE 한계, ΔEST 원인(교환 상호작용)과 크기 결정 요인, 인광 수명과 heavy atom 효과(할로젠 치환)
 - [x] Part 1 p27~37: CAMD 방법 3종, HF/LCAO-MO, Born-Oppenheimer, DFT(전자 밀도, Hohenberg-Kohn, Kohn-Sham), basis set 5종, B3LYP/6-31G(d), 구조 최적화
 - [x] Part 2 p2~10: 스핀코팅 원리·공정, 두께 조절 인자, uniformity 식, 가속도·증발, 결함 패턴, H ∝ ω^-N
-- [ ] 다음: Part 2 p11~18 (박막 vs 용액 Abs/PL, Franck-Condon, Stokes shift, self-quenching)
+- [x] Part 2 p11~18: 박막 vs 용액 (shift, broadening, ACQ), Lennard-Jones, Franck-Condon 복습, Stokes shift 식(파장·파수), 온도에 따른 vibronic 구조, self-quenching (SSA, TTA)과 농도 소광
+- [ ] 다음: Part 2 p20~32 (HOMO 측정 PES/UPS, 일함수, 계면 쌍극자, 표면처리) — p19 4주차 소개는 실험 단계에서
